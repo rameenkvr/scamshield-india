@@ -279,7 +279,7 @@ Planned improvements include:
 
 ## Project background and credits
 
-ScamShield India is maintained by [Rameen KV](https://github.com/rameenkvr). It was developed with AI-assisted tools as an independent social-impact initiative following participation in the Project Vega 26 Hackathon. The current project is a post-hackathon development, not a claim of a completed hackathon submission or award-winning entry.
+ScamShield India is maintained by [Rameen KV](https://github.com/rameenkvr). It was developed with AI-assisted tools as an independent social-impact initiative following participation in the Project Vega 26 Hackathon.
 
 The current public pre-release is [v1.3.0](https://github.com/rameenkvr/scamshield-india/releases/tag/v1.3.0).
 
