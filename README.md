@@ -81,6 +81,6 @@ Feedback, translation corrections, accessibility improvements and reproducible b
 
 ## Credits and license
 
-Maintained by [Rameen KV](https://github.com/rameenkvr). Developed with AI-assisted tools as an independent social-impact project following hackathon participation, not a completed hackathon submission.
+Maintained by [Rameen KV](https://github.com/rameenkvr). Developed with AI-assisted tools as an independent social-impact project following hackathon participation.
 
 Licensed under the [MIT License](LICENSE). OCR integration uses [Tesseract.js](https://github.com/naptha/tesseract.js). This project is not affiliated with any bank, government agency or law enforcement organisation.
